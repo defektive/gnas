@@ -5,7 +5,7 @@ go 1.25.4
 require (
 	github.com/analog-substance/util v1.1.7
 	github.com/reeflective/console v0.1.25
-	github.com/reeflective/readline v1.1.3
+	github.com/reeflective/readline v1.1.4
 	github.com/spf13/cobra v1.10.2
 	golang.org/x/sys v0.39.0
 )
